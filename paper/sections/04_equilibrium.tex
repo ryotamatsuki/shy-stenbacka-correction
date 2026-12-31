@@ -1,7 +1,7 @@
 \section{Pure equilibrium correspondence}
 \label{sec:equilibrium}
 
-The global response \eqref{eq:Bphi} changes the equilibrium set qualitatively.  Define the symmetric fixed point
+The global response \eqref{eq:Bphi} changes the equilibrium set qualitatively.  Define the uncapped symmetric fixed point
 \begin{equation}
 s=\frac{2\delta}{9\rho-2}.
 \label{eq:s}
@@ -60,7 +60,7 @@ Parameter region & Cap condition & Pure equilibrium set\\
 \end{tabular}
 \end{table}
 
-For the exact regression used in Figure~\ref{fig:br-witness},
+For the example used in Figure~\ref{fig:br-witness},
 \begin{equation}
 (\rho,\delta,\phi)=\left(\frac35,1,2\right),
 \label{eq:regression}
@@ -82,7 +82,15 @@ The coexistence of a symmetric equilibrium and an asymmetric pair occurs even th
 \qquad
 \left(\frac5{14},\frac34\right).
 \]
-In that all-active example, the steep decreasing regular best response together with the sourcing cap produces the asymmetric pair.
+In the second example the larger buyer outsources every input. Its rival still produces and buys some components outside. In the first example one firm produces nothing. The same equilibrium count can thus describe quite different market structures. The two examples hold \(\delta\) fixed, so varying \(\phi\) here also requires adjusting the demand intercept if \(H\) and \(\gamma\) are unchanged.
+
+\subsection{Where the investment analogy applies}
+In the notation of \cite{AmirWooders1998}, set expenditure \(X_j=i_j^2\), productivity \(\lambda=1/\sqrt{\rho}\), initial cost \(c=\lambda\phi\) and demand intercept \(a'=\lambda(\delta+\phi)\). Their expenditure ceiling is \(c^2/\lambda^2=\phi^2\). Their equation (1) then gives
+\[
+\frac{(a'-c+2\lambda\sqrt{X_j}-\lambda\sqrt{X_k})^2}{9}-X_j
+=\frac{(\delta+2i_j-i_k)^2}{9\rho}-i_j^2.
+\]
+This is precisely the both-active payoff. Their assumptions \(a'>2c\) and \(2\lambda^2 a'/c<9\) amount to \(\delta>\phi\) and \(s<\phi\). Their Proposition 1 already gives the three equilibria of our second example. The first example violates the demand condition. Extrapolating the squared expression there would award positive operating profit even to a firm with negative implied output. The change in the optimal response at zero output determines which sourcing choices survive.
 
 For \(\rho>2/3\), the active branch has slope magnitude
 \[

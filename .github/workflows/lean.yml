@@ -16,6 +16,7 @@ on:
       - '.github/workflows/lean.yml'
   pull_request:
     paths:
+      - 'paper/**'
       - 'ShyStenbackaFormal/**'
       - 'ShyStenbackaFormal.lean'
       - 'lakefile.toml'

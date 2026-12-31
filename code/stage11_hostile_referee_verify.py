@@ -198,9 +198,9 @@ for forbidden in (
     assert forbidden not in text, forbidden
 
 required = (
-    "complete pure Stage-I re-characterization of its Cournot source-duopoly case",
+    "complete pure Stage-I equilibrium set",
     "does not imply that outsourcing is globally a strategic complement",
-    "not a new general theory of outsourcing",
+    "thresholds here depend on linear demand and quadratic monitoring costs",
     "complete mixed-strategy correspondence",
     "not formally mechanized",
     "positive-length increasing piece survives",

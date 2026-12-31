@@ -5,6 +5,7 @@ PYTHON ?= python3
 verify: verify-python verify-formal
 
 verify-python:
+	$(PYTHON) code/rio_duopoly_check.py
 	$(PYTHON) code/stage01_verify.py
 	$(PYTHON) code/stage04_verify.py
 	$(PYTHON) code/stage04_hotelling_refinement_verify.py

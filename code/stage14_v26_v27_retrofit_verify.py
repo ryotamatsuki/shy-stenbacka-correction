@@ -33,6 +33,7 @@ retrofit = required["retrofit report"].read_text(encoding="utf-8")
 workflow = required["workflow provenance"].read_text(encoding="utf-8")
 repro = (PAPER / "sections/07_reproducibility.tex").read_text(encoding="utf-8")
 appendix = (PAPER / "sections/appendix.tex").read_text(encoding="utf-8")
+appendix += (PAPER / "sections/05_implications.tex").read_text(encoding="utf-8")
 
 # v2.6 verification-actor separation.
 for actor in ("AUTHOR", "AI", "COMPUTATION", "FORMAL", "EXTERNAL HUMAN"):
