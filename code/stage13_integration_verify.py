@@ -68,7 +68,7 @@ assert "\\label{tab:eq-regimes}" in ALL
 assert "\\ref{tab:eq-regimes}" in ALL
 
 assert "complete pure Stage-I" in ALL
-assert "not a new general theory" in ALL
+assert "thresholds here depend on linear demand and quadratic monitoring costs" in ALL
 assert "not a refinement claim" in ALL
 assert "not formally mechanized" in ALL
 

@@ -1,0 +1,14 @@
+# Editorial reassessment • Stage 6 and 7.5
+**Conditional go for a focused theory article.** The strongest reason to publish is that an apparent disagreement between two accounts of outsourcing disappears once a benchmark is solved correctly, yet that agreement gives only a conditional forecast for individual firms. It takes the complete bounded game to distinguish buying different fractions while both firms produce from differences that coincide with a rival producing nothing. Readers can see precisely when the analyst may use a representative producer and when this suppresses other pure outcomes in duopoly.
+
+## Ranking and limits
+1. Lead with the marginal return to monitoring. At fixed demand and technology, the sales term falls faster than the unilateral output response grows. The published positive sign reverses in the interior. The sourcing cap permits equality. König already delivers the interior direction. The comparison is per firm across admissible counts on the symmetric branch.
+2. The strongest technical contribution is the classification of the entire pure duopoly set subject to both constraints. Amir and Wooders cover the strictly all-active overlap under their assumptions. See §4.1 and RIO_LITERATURE_COMPARISON.md. Neither a generic concavity argument nor a contraction over one branch settles all five cases. The knife edge includes a singleton. The analysis supplies no selection rule.
+3. Increasing responses occur only on the feasible rival participation boundary. They qualify a substitution claim. The small-cap witness and the all-active witness rule out stronger interpretations. The welfare calculation shows a cost of ignoring selection.
+4. Spatial prices illustrate why solving off-path subgames matters even for a symmetric claim. Their distinct continuation problem belongs in Appendix B.
+
+## Strongest objection
+Which allocation follows entry? The paper has no answer beyond symmetric comparisons. The missing selection mechanism is essential for an unconditional forecast, which is excluded from the question as operationalized in the abstract and introduction. An endogenous-entry or dynamic selection model would change the economics and require new assumptions. Defer it to separate Stage 0 intake if chosen by the author. No extension authorized here.
+
+## Position
+The original title serves a correction notice. “Competition and the Distribution of Outsourcing” suggests a general distributional prediction. The selected question title names the original model and the abstract identifies the margin. A note centered on the derivative would leave the consequential limits of symmetry unexplained. Prefer the focused regular article, with a shorter reassessment as fallback if the editor confirms a note category. No priority claim. Desk rejection remains plausible given the two exact overlaps and lack of selection or empirical validation.

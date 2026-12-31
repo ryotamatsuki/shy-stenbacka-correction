@@ -1,0 +1,5 @@
+# RIO revision • 31 December 2026
+Base 2df9f0b335f9639f5dca260fd7cb16d0db54f3f9 (no runs returned for this exact SHA). Rebuilt the absent tracked PDF from main, 23 pages. Workflow a42420c89398a46cf284ee273b0d4a6bce6cce3e v3.2. Preserve the v2.2 pin, Stage 12 v2.3 review and later retrofits through v2.7. Apply current contribution, provenance and verification checks prospectively. No blanket v3.2 certification.
+1. Retain the Stage 1 identity ledger, Stage 8 September amendments and Stage 11 recertification over the original passes. C7 requires a feasible interval, C8 exhausts branches, exit is unnecessary for multiplicity. Return mathematical defects to 4/4A then 6–8 and 11 before reuse.
+2. Reopen 6 and 7.5 editorial scope for the Amir–Wooders mapping. No extension. Reassess 11–12 with independent AI readers and primary literature.
+3. Rebuild 10/13 exposition and flat files, check 9 computational evidence, repeat 14 QA. The September conditional pass cannot authorize this revision. Stage 15 withheld. No merge, submission or payment.
